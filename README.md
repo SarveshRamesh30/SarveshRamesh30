@@ -1,53 +1,15 @@
-<h1 align="center">Hi 👋, I'm Sarvesh</h1>
+ 
+<h1 align="center">👋 Hey there! I'm Sarvesh Ramesh</h1>
+
+<h3 align="center">
+  💻 Java Full Stack Developer | 🐍 Python Full Stack Developer | 🚀 Software Development Intern
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Frontend+Developer;Aspiring+Full+Stack+Developer;Computer+Science+Engineering+Student;Cloud+Computing+Enthusiast" alt="Typing SVG" />
-</p>
-
-<h3 align="center">Computer Science Engineering Student | Frontend Developer | Aspiring Full Stack Developer</h3>
-
----
-
-## 👨‍💻 About Me
-
-🎓 B.E. Computer Science Engineering Student at Chennai Institute of Technology
-
-💻 Skilled in C, C++, Java, Python
-
-🌐 Frontend Developer passionate about creating responsive and user-friendly websites
-
-☁️ Fullstack Developer
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,git,github,vscode" />
-</p>
-
----
-
-## 🌱 Currently Learning
-
-- Full Stack Development
-- Web Development
-- Git & GitHub
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sarvesh_ramesh-85b728383">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="50" />
-  </a>
-
-  <a href="https://github.com/SarveshRamesh30">
-    <img src="https://skillicons.dev/icons?i=github" height="50" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Java+Full+Stack+Developer+%E2%98%95;Python+Full+Stack+Developer+%F0%9F%90%8D;Spring+Boot+%7C+Django+Developer;Frontend+Developer+%F0%9F%8C%90;Building+Ideas+Into+Digital+Solutions+%E2%9A%A1" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SarveshRamesh30&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+  <img src="https://img.shields.io/badge/Internship-Mphasis-FF5733?style=for-the-badge&logo=accenture&logoColor=white" />
+  <img src="https://img.shields.io/badge/Domain-Full%20Stack%20Development-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Developer%20Mode-00C853?style=for-the-badge&logo=visual
